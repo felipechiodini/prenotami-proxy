@@ -1,0 +1,16 @@
+[
+    {
+        "Disabled": false,
+        "Group": null,
+        "Selected": false,
+        "Text": "Agendamento único",
+        "Value": "1"
+    },
+    {
+        "Disabled": false,
+        "Group": null,
+        "Selected": false,
+        "Text": "Agendamento múltiplo",
+        "Value": "2"
+    }
+]
