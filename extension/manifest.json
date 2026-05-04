@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Script",
+  "version": "1.0",
+  "permissions": [
+    "clipboardRead"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://prenotami.esteri.it/Services/Booking/5688", "https://prenotami.esteri.it/Services/Booking/4705"],
+      "js": ["script.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
